@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200">
+  <!-- Green Circle (No background, just the circle) -->
+  <circle cx="50" cy="50" r="48" fill="#2ecc71" />
+  
+  <!-- White Play Triangle -->
+  <polygon points="40,30 70,50 40,70" fill="#ffffff" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.left {
+    width: 25vw;
+}
+
+.right {
+    width: 75vw;
+    position: relative;
+
+}
+
+.home ul li {
+    width: 44px;
+    list-style: none;
+    gap: 10px;
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    align-items: center;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 44px;
+
+}
+
+.logo {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+}
+
+.bg-grey {
+    background-color: rgb(25 23 23);
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.heading button {
+    width: 80px;
+    color: white;
+
+}
+
+.l1 {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+
+}
+
+.l2 {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.g1 a {
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.g1 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+}
+
+.g1 button {
+    color: aliceblue;
+    height: 40px;
+    width: 80px;
+}
+
+.library.bg-grey.rounded.m1.p1.f1 {
+    min-height: 50vh;
+    max-height: 80vh;
+    height: 40vh;
+    overflow: scroll;
+}
+
+.nav img {
+    width: 30px;
+}
+
+.nav,
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: rgb(59 56 56);
+}
+
+.spotifyplaylists {
+    padding: 16px;
+}
+
+.card {
+
+    width: 178px;
+    border-radius: 5px;
+    background-color: rgb(59, 57, 57);
+    padding: 10px;
+    position: relative;
+
+}
+
+.card img {
+    object-fit: contain;
+    width: 100%;
+}
+
+.card>* {
+    padding-top: 3px;
+}
+
+.cardcontainer {
+    margin: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    max-height: 70vh;
+
+}
+
+img.play {
+    width: 50px;
+    position: absolute;
+    top: 138px;
+    /* This is where it stops when hovering */
+    right: 8%;
+    opacity: 1;
+    transition: all 0.5s ease-out;
+    /* Changed 3s to 0.5s (faster feels better for hovering) */
+
+    /* ADD THIS: This moves it down 20px when the page loads (starting position) */
+    transform: translateY(20px);
+}
+
+/* ADD THIS: This is what happens when you hover over it */
+img.play:hover {
+    /* This moves it back up 20px to its original 'top: 138px' position */
+    transform: translateY(0px);
+}
+
+.d1:hover {
+    font-size: 1.1rem;
+    color: red;
+    background-color: blue;
+}
+
+.d2:hover {
+    font-size: 1.1rem;
+    color: red;
+    background-color: blue;
+}
+
+.hamburger {
+    display: none;
+}
+
+.playbar {
+    position: fixed;
+    bottom: 38px;
+    width: 66vw;
+    padding: 12px 12px;
+    height: 6%;
+}
+
+.seekbar {
+    height: 2px;
+    width: 58vw;
+    border-radius: 10px;
+    border: 2px solid rgb(29, 29, 29);
+    position: absolute;
+    background-color: rgb(7, 134, 245);
+    bottom: 4px;
+    left: 19px;
+    cursor: pointer;
+
+}
+
+.circle {
+    width: 13px;
+    height: 13px;
+    border-radius: 13px;
+    background-color: rgb(55, 5, 235);
+    position: absolute;
+    top: -7px;
+    left: 0%;
+    transition: left 0.5s;
+}
+
+.songsbuttons img {
+    cursor: pointer;
+}
+
+@media (max-width : 1000px) {
+    .left {
+        background-color: black;
+        position: absolute;
+        left: -120%;
+        transition: all .3s;
+        z-index: 1;
+        width: 370px;
+    }
+
+    .left .close {
+        position: absolute;
+        right: 31px;
+        top: 25px;
+        display: block;
+    }
+
+    .right {
+        width: 100vw;
+    }
+
+    .playbar {
+        width: 88vw;
+
+    }
+
+    .seekbar {
+        width: 84vw;
+    }
+
+
+    .hamburger {
+        display: block;
+    }
+
+    
+
+    .spotifyplaylists {
+        margin: 0;
+        padding: 0;
+    }
+
+    .cardcontainer {
+        margin: 0;
+        justify-content: center;
+    }
+
+    .volume:hover .volume-slider {
+        width: 40px;
+        /* Adjust width to your preference */
+        opacity: 1;
+    }
+    img.play {
+    width: 70px;
+    position: absolute;
+    top: 293px;
+    /* This is where it stops when hovering */
+    right: 8%;
+    opacity: 1;
+    transition: all 0.5s ease-out;
+    /* Changed 3s to 0.5s (faster feels better for hovering) */
+
+    /* ADD THIS: This moves it down 20px when the page loads (starting position) */
+    transform: translateY(20px);
+}
+
+}

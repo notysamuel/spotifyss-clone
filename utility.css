@@ -1,0 +1,178 @@
+.border{
+    border: 2px solid red;
+    margin: 3px;
+}
+.flex{
+    display: flex;
+}
+.justify-centre{
+    justify-content: center;
+}
+.items-center{
+    align-items:center
+}
+.rounded{
+    border-radius: 7px;
+}
+
+.m1{
+    margin: 15px;
+}
+.p1{
+    padding: 15px;
+}
+@font-face {
+    font-family: 'circularstd';
+    src: url(circular-std-medium-500.ttf) format('truetype');
+    font-display: swap;
+}
+.f1{
+    font-family:'circularstd' ;
+}
+.height1{
+    min-height: 40vh;
+    max-height: 80vh;
+}
+.d1{
+    color: white;
+    background-color: black;
+    width: 60px;
+    border-radius: 20px;
+height: 40px;
+}
+.d2{
+width: 60px;
+height: 40px;
+border-radius: 20px;
+color: aliceblue;
+background-color: rgb(141, 135, 135);
+}
+/* =========================================
+   DARK SCROLLBAR STYLES
+   ========================================= */
+
+/* 1. THE SCROLLBAR TRACK (The background behind the bar) */
+::-webkit-scrollbar {
+    width: 12px;               /* Width of vertical scrollbar */
+    height: 12px;              /* Height of horizontal scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;       /* Very dark gray background */
+    border-radius: 0px;        /* Optional: Makes the track rounded */
+}
+
+/* 2. THE SCROLLBAR THUMB (The actual sliding part) */
+::-webkit-scrollbar-thumb {
+    background: #4a4a4a;       /* Medium-dark gray for the handle */
+    border-radius: 6px;        /* Rounded edges for the handle */
+    border: 2px solid #1a1a1a; /* Creates a border effect (matches track) */
+}
+
+/* 3. THE SCROLLBAR THUMB - HOVER STATE (When you mouse over it) */
+::-webkit-scrollbar-thumb:hover {
+    background: #6e6e6e;       /* Lightens up a bit when you hover over it */
+}
+
+/* 4. THE SCROLLBAR THUMB - ACTIVE STATE (When you click and drag it) */
+::-webkit-scrollbar-thumb:active {
+    background: #888888;       /* Lightens up more when you are dragging it */
+}
+
+/* 5. THE SCROLLBAR CORNER (The square where horizontal and vertical bars meet) */
+::-webkit-scrollbar-corner {
+    background: #1a1a1a;       /* Matches the track color */
+}
+
+/* =========================================
+   FIREFOX SUPPORT (Different syntax)
+   ========================================= */
+* {
+    scrollbar-width: thin;            /* Makes it thinner on Firefox */
+    scrollbar-color: #4a4a4a #1a1a1a; /* thumb color | track color */
+}
+.songsbuttons img{
+    width: 5vh;
+
+}
+.songsbuttons{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    background-color: aliceblue;
+    width: 80%;
+    padding: 11px;
+}
+.songlist ul{
+    padding: 12px 0;
+}
+.songlist ul li{
+    list-style-type: decimal;
+ gap: 34px;
+    display: flex;
+    cursor: pointer;border-radius: 5px;
+    padding: 12px 0;
+    border: 1px solid white;
+    margin: 12px 0;
+    padding: 10px;
+    overflow-x: scroll;
+}
+.close{
+    display: none;
+}
+.playnow{
+    display: flex;
+    gap: 10px;
+}
+.songinfo,.songtime{
+    color:blue;
+    background-color: white;
+}
+.abar{
+    display: flex;
+}
+.volume{
+    background-color: aliceblue;
+    
+}
+.volume img{
+    width: 30px;
+}
+.r1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+      width: 267x;
+}
+/* Container alignment */
+.volume {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: aliceblue;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Base slider styles - hidden by default */
+.volume .volume-slider {
+    width: 0;
+    opacity: 0;
+    transition: width 0.3s ease, opacity 0.2s ease;
+    cursor: pointer;
+}
+
+/* Hover state - expands the slider smoothly when hovering the container */
+.volume:hover .volume-slider {
+    width: 80px; /* Adjust width to your preference */
+    opacity: 1;
+}
+
+/* Keep your image size constraint */
+.volume img {
+    width: 30px;
+}
+
